@@ -74,6 +74,12 @@ AWS AI & ML Scholar (Challenge Graduate) | Amazon Web Services & Udacity — Jun
 
 11. Travel Grant COMBINE'2026 (300 aud)
 
+12. Consumers Committee Partner for Hunter New England LHD
+
+13. Peer Reviewer for  NSW Cancer Summit 2027
+
+14. Open Data Sponsor  Grant from AWS for oncogenerator-endo data.
+
 ```
 
 ## Conferences 
