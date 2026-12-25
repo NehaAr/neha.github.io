@@ -45,6 +45,7 @@ I am a Casual Academic (Data Structures) and PhD Candidate at the University of 
 17. Peer Reviewer- Journal of Open Source Software(JOSS).
 18. Peer Reviewer -ABACBS 2026
 19. Session Co-chair COMBINE 2026
+20. Peer Reviewer for  NSW Cancer Summit 2027
 
 
 ```
@@ -76,9 +77,7 @@ AWS AI & ML Scholar (Challenge Graduate) | Amazon Web Services & Udacity — Jun
 
 12. Consumers Committee Partner for Hunter New England LHD
 
-13. Peer Reviewer for  NSW Cancer Summit 2027
-
-14. Open Data Sponsor  Grant from AWS for oncogenerator-endo data.
+13. Open Data Sponsor  Grant from AWS for oncogenerator-endo data.
 
 ```
 
